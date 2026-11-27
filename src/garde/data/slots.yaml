@@ -3,7 +3,7 @@ grain_base:
   required_roles: [grain_base]
   preferred_classes: [grain]
   required_method: [boil, bake, steam, fry]
-  amount: {per_serving: 180}
+  amount: {per_serving: 200}  # cooked: 75g dry at the grains' 0.375
   time: {active: 2, passive: 12}
   max_ingredients: 1
 
@@ -244,7 +244,7 @@ curry_grain_base:
   required_roles: [grain_base]
   preferred_classes: [grain]
   required_method: [boil, steam, fry]
-  amount: {per_serving: 180}
+  amount: {per_serving: 200}  # cooked: 75g dry at the grains' 0.375
   time: {active: 5, passive: 15}
   max_ingredients: 1
   notes: Rice preferred for curries. Flatbread works too.
@@ -375,7 +375,7 @@ pasta_base:
   required_roles: [grain_base]
   required_classes: [pasta]
   required_method: [boil]
-  amount: {per_serving: 180}
+  amount: {per_serving: 200}  # cooked: 75g dry at the grains' 0.375
   time: {active: 2, passive: 10}
 
 noodle_base:
@@ -383,7 +383,7 @@ noodle_base:
   required_roles: [grain_base]
   required_classes: [noodle]
   required_method: [boil, steam]
-  amount: {per_serving: 180}
+  amount: {per_serving: 200}  # cooked: 75g dry at the grains' 0.375
   time: {active: 3, passive: 5}
 
 rice_base:
@@ -391,7 +391,7 @@ rice_base:
   required_roles: [grain_base]
   required_classes: [rice]
   required_method: [boil, steam]
-  amount: {per_serving: 180}
+  amount: {per_serving: 200}  # cooked: 75g dry at the grains' 0.375
   time: {active: 3, passive: 15}
 
 bread_base:
@@ -600,7 +600,7 @@ porridge_base:
   label: Porridge Grain
   required_roles: [porridge_base]
   required_method: [boil]
-  amount: {per_serving: 200}
+  amount: {per_serving: 300}  # oats and water: 100g oats
   time: {active: 2, passive: 8}
 
 fruit_topping:

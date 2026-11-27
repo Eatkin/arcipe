@@ -36,7 +36,7 @@ roux:
 
 flatbread:
   base_ingredients: [plain_flour]
-  base_ratio: {plain_flour: 0.6}
+  base_ratio: {plain_flour: 0.5}  # 200g cooked: 2 flatbreads from 100g flour
   method: fry
   time: {active: 15, passive: 0}
   unlocked_roles: [grain_base]
@@ -45,7 +45,7 @@ flatbread:
 
 dumplings:
   base_ingredients: [plain_flour, butter]
-  base_ratio: {plain_flour: 0.6, butter: 0.3}
+  base_ratio: {plain_flour: 0.45, butter: 0.23}  # 100g flour + 50g fat + water makes ~220g
   method: blend
   time: {active: 10, passive: 20}
   unlocked_roles: [bulk, grain_base]

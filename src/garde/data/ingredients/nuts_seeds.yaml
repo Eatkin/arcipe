@@ -2,6 +2,7 @@ cashews:
   name: Cashews
   classes: [nut]
   roles: [fat_emulsifier, sauce_base]
+  max_per_serving: 40
   flavour: [rich, sweet, nutty]
   colour: white
   season: [all]

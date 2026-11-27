@@ -62,7 +62,7 @@ grain_salad:
   preferred_ingredients: [quinoa, bulgur, pearl_barley, cucumber, tomato, chickpeas, parsley, mint, lemon, olive_oil]
   slots: [hearty_base, raw_veg, protein_bulk, dressing_fat, acid_bright, finish_herb, texture_top]
   slot_overrides:
-    hearty_base: {required_classes: [grain, legume], excluded_classes: [pasta, noodle, bread], preferred_classes: [grain], amount: {per_serving: 150}}
+    hearty_base: {required_classes: [grain, legume], excluded_classes: [pasta, noodle, bread], preferred_classes: [grain], amount: {per_serving: 200}}
     protein_bulk: {required_roles: [protein, bulk], max_ingredients: 1}  # holds its shape: no red lentils
     raw_veg: {amount: {per_serving: 100}}
   edges:

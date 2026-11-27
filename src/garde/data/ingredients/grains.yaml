@@ -6,7 +6,7 @@ spaghetti:
   colour: yellow
   season: [all]
   price: cheap
-  stock_ratio: 0.4
+  stock_ratio: 0.375
   unlimited: true
   cuisine_context: [italian]
   nutrition: [high_carb]
@@ -20,7 +20,7 @@ farro:
   season: [all]
   price: pricey
   pack_weight: 500
-  stock_ratio: 0.4
+  stock_ratio: 0.375
   cuisine_context: [italian]
   nutrition: [high_carb, high_fibre]
 
@@ -56,7 +56,7 @@ basmati_rice:
   colour: white
   season: [all]
   price: cheap
-  stock_ratio: 0.35
+  stock_ratio: 0.375
   unlimited: true
   cuisine_context: [indian, levantine]
   nutrition: [high_carb]
@@ -69,7 +69,7 @@ brown_rice:
   colour: brown
   season: [all]
   price: cheap
-  stock_ratio: 0.35
+  stock_ratio: 0.375
   unlimited: true
   nutrition: [high_carb]
 
@@ -82,7 +82,7 @@ sushi_rice:
   season: [all]
   price: moderate
   pack_weight: 500
-  stock_ratio: 0.35
+  stock_ratio: 0.375
   unlimited: true
   cuisine_context: [japanese]
   nutrition: [high_carb]
@@ -96,7 +96,7 @@ pasta:
   season: [all]
   price: cheap
   unlimited: true
-  stock_ratio: 0.4
+  stock_ratio: 0.375
   cuisine_context: [italian]
   nutrition: [high_carb]
 
@@ -109,7 +109,7 @@ noodles:
   season: [all]
   price: moderate
   pack_weight: 300
-  stock_ratio: 0.4
+  stock_ratio: 0.375
   cuisine_context: [chinese, japanese, korean]
   nutrition: [high_carb]
 
@@ -122,7 +122,7 @@ rice_noodles:
   season: [all]
   price: moderate
   pack_weight: 250
-  stock_ratio: 0.4
+  stock_ratio: 0.375
   cuisine_context: [thai, chinese]
   nutrition: [high_carb]
 
@@ -135,7 +135,7 @@ quinoa:
   season: [all]
   price: pricey
   pack_weight: 500
-  stock_ratio: 0.35
+  stock_ratio: 0.375
   nutrition: [high_protein, high_fibre]
 
 couscous:
@@ -147,7 +147,7 @@ couscous:
   season: [all]
   price: moderate
   pack_weight: 500
-  stock_ratio: 0.4
+  stock_ratio: 0.375
   cuisine_context: [levantine, mediterranean]
   nutrition: [high_carb]
 
@@ -160,7 +160,7 @@ bulgur:
   season: [all]
   price: moderate
   pack_weight: 500
-  stock_ratio: 0.4
+  stock_ratio: 0.375
   cuisine_context: [levantine]
   nutrition: [high_fibre]
 
@@ -173,7 +173,7 @@ pearl_barley:
   season: [all]
   price: cheap
   pack_weight: 500
-  stock_ratio: 0.35
+  stock_ratio: 0.375
   cuisine_context: [british, eastern_european]
   nutrition: [high_fibre]
 
@@ -186,7 +186,7 @@ buckwheat:
   season: [all]
   price: moderate
   pack_weight: 500
-  stock_ratio: 0.4
+  stock_ratio: 0.375
   cuisine_context: [eastern_european]
   nutrition: [high_fibre]
 
@@ -199,7 +199,7 @@ oats:
   season: [all]
   price: cheap
   unlimited: true
-  stock_ratio: 0.25
+  stock_ratio: 0.33
   nutrition: [high_fibre]
   notes: 40g oats makes ~160g porridge, hence the stock ratio.
 
@@ -212,7 +212,7 @@ millet:
   season: [all]
   price: moderate
   pack_weight: 500
-  stock_ratio: 0.3
+  stock_ratio: 0.375
   cuisine_context: [eastern_european]
 
 gram_flour:
@@ -238,7 +238,7 @@ udon:
   season: [all]
   price: moderate
   pack_weight: 300
-  stock_ratio: 0.4  # dried; the vacuum packs of fresh are ~1.0
+  stock_ratio: 0.375  # dried; the vacuum packs of fresh are ~1.0
   cuisine_context: [japanese]
   nutrition: [high_carb]
 
@@ -251,7 +251,7 @@ soba:
   season: [all]
   price: moderate
   pack_weight: 250
-  stock_ratio: 0.4
+  stock_ratio: 0.375
   cuisine_context: [japanese]
   nutrition: [high_carb]
 
@@ -301,7 +301,7 @@ arborio_rice:
   season: [all]
   price: moderate
   pack_weight: 500
-  stock_ratio: 0.33  # drafted: soaks up ~3x its weight in stock
+  stock_ratio: 0.375  # drafted: soaks up ~3x its weight in stock
   cuisine_context: [italian]
   nutrition: [high_carb]
 

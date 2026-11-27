@@ -4,6 +4,7 @@ tortillas:
   aisle: bakery
   classes: [bread]
   roles: [grain_base]
+  max_per_serving: 80
   flavour: [mild]
   colour: beige
   season: [all]
@@ -18,6 +19,7 @@ bread:
   storage: counter
   classes: [bread]
   roles: [grain_base]
+  max_per_serving: 100
   flavour: [mild]
   colour: brown
   season: [all]
