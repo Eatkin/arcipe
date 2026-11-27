@@ -154,7 +154,7 @@ noodle_salad:
   colour_dominant: green
   cuisine_context: [thai, chinese, universal]
   meal_type: [lunch, dinner]
-  preferred_ingredients: [rice_noodles, cucumber, carrot, radish, broccoli, mushrooms, tofu, peanut_sauce, frozen_peas, fresh_peas, lime, coriander_leaf, sesame_seeds, capers]
+  preferred_ingredients: [rice_noodles, rice_noodles_wok, cucumber, carrot, radish, broccoli, mushrooms, tofu, peanut_sauce, frozen_peas, fresh_peas, lime, coriander_leaf, sesame_seeds, capers]
   slots: [noodle_base, raw_veg, cooked_veg, protein_bulk, creamy_drizzle, acid_bright, finish_herb, texture_top]
   slot_overrides:
     cooked_veg: {optional: true, amount: {per_serving: 80}}

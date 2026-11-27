@@ -101,7 +101,7 @@ pasta:
   nutrition: [high_carb]
 
 noodles:
-  name: Wheat Noodles
+  name: Wheat Noodles (dried)
   classes: [grain, noodle]
   roles: [grain_base]
   flavour: [mild]
@@ -114,7 +114,7 @@ noodles:
   nutrition: [high_carb]
 
 rice_noodles:
-  name: Rice Noodles
+  name: Rice Noodles (dried)
   classes: [grain, noodle]
   roles: [grain_base]
   flavour: [mild]
@@ -230,7 +230,7 @@ gram_flour:
 
 # From the cupboard audit, 2026-11-25. Numbers drafted.
 udon:
-  name: Udon Noodles
+  name: Udon Noodles (dried)
   classes: [grain, noodle]
   roles: [grain_base]
   flavour: [mild]
@@ -238,7 +238,7 @@ udon:
   season: [all]
   price: moderate
   pack_weight: 300
-  stock_ratio: 0.375  # dried; the vacuum packs of fresh are ~1.0
+  stock_ratio: 0.375  # straight-to-wok packs are udon_wok
   cuisine_context: [japanese]
   nutrition: [high_carb]
 
@@ -253,6 +253,57 @@ soba:
   pack_weight: 250
   stock_ratio: 0.375
   cuisine_context: [japanese]
+  nutrition: [high_carb]
+
+# Straight-to-wok: ready-cooked, shelf-stable, 2 x 150g sachets, one a portion
+# (Tesco, Amoy, Blue Dragon). Shelf life and opened_days drafted.
+udon_wok:
+  name: Udon Noodles (straight to wok)
+  classes: [grain, noodle]
+  roles: [grain_base]
+  flavour: [mild]
+  colour: white
+  season: [all]
+  price: moderate
+  pack_weight: 300
+  unit_weight: 150  # one sachet
+  stock_ratio: 0.75  # 200g in the dish from a 150g sachet (oil and sauce)
+  shelf_life_days: 180
+  opened_days: 2
+  cuisine_context: [japanese]
+  nutrition: [high_carb]
+
+noodles_wok:
+  name: Wheat Noodles (straight to wok)
+  classes: [grain, noodle]
+  roles: [grain_base]
+  flavour: [mild]
+  colour: yellow
+  season: [all]
+  price: moderate
+  pack_weight: 300
+  unit_weight: 150  # one sachet
+  stock_ratio: 0.75
+  shelf_life_days: 180
+  opened_days: 2
+  cuisine_context: [chinese, japanese, korean]
+  nutrition: [high_carb]
+  notes: Check the label; some "medium" or "thread" noodles contain egg.
+
+rice_noodles_wok:
+  name: Rice Noodles (straight to wok)
+  classes: [grain, noodle]
+  roles: [grain_base]
+  flavour: [mild]
+  colour: white
+  season: [all]
+  price: moderate
+  pack_weight: 300
+  unit_weight: 150  # one sachet
+  stock_ratio: 0.75
+  shelf_life_days: 180
+  opened_days: 2
+  cuisine_context: [thai, chinese]
   nutrition: [high_carb]
 
 wholemeal_flour:
