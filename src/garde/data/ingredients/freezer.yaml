@@ -13,6 +13,7 @@ frozen_peas:
   name: Peas (frozen)
   classes: [legume]
   roles: [sauce_base, bulk, protein, garnish]
+  max_per_serving: 50  # a portion of frozen veg
   flavour: [sweet, fresh, grassy]
   colour: green
   season: [all]
@@ -25,6 +26,7 @@ frozen_sweetcorn:
   name: Sweetcorn (frozen)
   classes: [fruit_veg]
   roles: [bulk, sweetener, texture_top]
+  max_per_serving: 50  # a portion of frozen veg
   flavour: [sweet]
   colour: yellow
   season: [all]

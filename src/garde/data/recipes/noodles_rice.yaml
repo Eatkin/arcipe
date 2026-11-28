@@ -39,7 +39,7 @@ noodle_soup:
     whatever's in.
   colour_dominant: brown
   cuisine_context: [chinese, japanese, thai]
-  preferred_ingredients: [ginger, garlic, mushrooms, tofu, spinach, miso, soy_sauce, rice_noodles, lime]
+  preferred_ingredients: [ginger, garlic, mushrooms, tofu, spinach, miso, soy_sauce, rice_noodles, rice_noodles_wok, lime]
   slots: [aromatic_base, stock_liquid, cooked_veg, protein_bulk, stir_fry_seasoning, heat, noodle_base, finish_herb, acid_bright]
   slot_overrides:
     aromatic_base: {preferred_classes: [rhizome, allium]}

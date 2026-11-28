@@ -101,8 +101,8 @@ def _flatbread_and_roux() -> Recipe:
 def test_staple_can_be_shared_between_prepared_forms():
     r = resolve(_flatbread_and_roux(), ["butter"], servings=2)
     assert r.success, r.summary()
-    # 360g flatbread at 0.6 flour + 60g roux at 0.5 flour
-    assert r.consumed["plain_flour"] == pytest.approx(246)
+    # 400g flatbread at 0.5 flour + 60g roux at 0.5 flour
+    assert r.consumed["plain_flour"] == pytest.approx(230)
 
 
 def test_non_staple_cannot_be_shared_between_prepared_forms():

@@ -104,7 +104,7 @@ stuffed_veg:
     roast_veg: {label: Veg to Stuff, preferred_classes: [fruit_veg, squash], max_ingredients: 1, amount: {per_serving: 250}}
     spice_bloom: {max_ingredients: 3}
     tomato_sauce_body: {amount: {per_serving: 120}}
-    hearty_base: {label: Filling Grain, optional: true, required_classes: [grain, rice], excluded_classes: [pasta, noodle, bread], amount: {per_serving: 80}}
+    hearty_base: {label: Filling Grain, optional: true, required_classes: [grain, rice], excluded_classes: [pasta, noodle, bread], amount: {per_serving: 120}}
     protein_bulk: {optional: true, max_ingredients: 1}
   edges:
     - {from: aromatic_base,     to: tomato_sauce_body, type: combine}

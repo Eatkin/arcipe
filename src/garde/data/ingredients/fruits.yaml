@@ -2,6 +2,7 @@ frozen_fruit:
   name: Frozen Fruit
   classes: [stone_fruit]
   roles: [sweetener, bulk_blendable]
+  max_per_serving: 80  # a portion
   flavour: [sweet, rich, floral]
   colour: red
   season: [all]
